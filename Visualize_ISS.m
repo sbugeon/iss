@@ -81,7 +81,6 @@ for i=1:length(GeneN)
 end
 legend(GeneN)
 
-
 %% To change the gene symbols:
 % Modify change_gene_symbols.m function: assign a color and marker for each
 % gene for plotting
