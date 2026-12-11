@@ -1,4 +1,4 @@
-function app = GUI_extractANDfilter(app)
+function app = GUI_extractANDfilter(app,SliceNb)
 o = iss_OMP;
 
 Vars = {'AnchorChannel','AnchorRound','GadChannel','GadRound','GcampChannel','GcampRound',...
@@ -7,7 +7,6 @@ for i=1:length(Vars)
     o.(Vars{i}) = app.([Vars{i},'EditField']).Value;
 end
 
-SliceNb = app.SliceprefixEditField.Value;
 RoundSuffix = app.RoundsuffixEditField.Value;
 RoundSuffix = split( RoundSuffix, ',');
 if length(RoundSuffix) ~= o.nRounds + o.nExtraRounds
