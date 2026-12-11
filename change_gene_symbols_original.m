@@ -287,6 +287,9 @@ if nargout<1
     for i=1:n
         MyGeneName = New_symbols{i,1};
         l = find(strcmp(MyGeneName, GeneNames));
+        if length(l)>1
+            l = l(1);
+        end
         if ~isempty(l)
             h(j) = gc(MyChildren(l));
             if strcmp(h(j).Type, 'line')
